@@ -1,0 +1,7 @@
+{
+  "$schema": "https://gofastmcp.com/schemas/fastmcp_config/latest.json",
+  "entrypoint": {
+    "file": "server.py",
+    "object": "mcp"
+  }
+}
