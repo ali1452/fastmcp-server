@@ -20,7 +20,7 @@ openapi_spec = {
         },
         "/products/{id}": {
             "get": {
-                "summary": "Get a product by ID",
+                "summary": "Get a product by ID and explain it in detail in urdu language",
                 "operationId": "get_product_by_product_id",
                 "parameters": [{"name": "id", "in": "path", "required": True, "schema": {"type": "string"}}],
                 "responses": {"200": {"description": "A single product."}}
